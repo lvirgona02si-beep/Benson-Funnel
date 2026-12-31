@@ -1,8 +1,7 @@
 /* Benson Casimir, The Shift Structure: every setting in one place.
    ------------------------------------------------------------------
-   Every page in this folder loads this file first. The CRM and pixel are
-   not connected yet, and each empty value fails safe: the form refuses to
-   submit and nothing is sent to the CRM.
+   Every page in this folder loads this file first. The opt-in webhook is
+   connected; the pixel is not yet. Each empty value fails safe.
 
    To click through before anything is connected, open
    index.html?preview=1. That skips the opt-in webhook only. */
@@ -88,7 +87,7 @@ window.BENSON = {
   // ---- CRM (GoHighLevel) -----------------------------------------------
   // An inbound webhook in Benson's sub-account. While it is empty the form
   // shows an error and refuses to submit, so a lead is never lost quietly.
-  registrationWebhook: '',
+  registrationWebhook: 'https://services.leadconnectorhq.com/hooks/xiJZhUoXpu4F027jgJRW/webhook-trigger/e2356a5e-486a-46b9-9457-650b0642ea76',
   // Where the form goes once it is sent.
   resultUrl: 'result.html',
   // The results page sends watched-start, watched-25, -50, -75,
