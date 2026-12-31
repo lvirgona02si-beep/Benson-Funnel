@@ -94,18 +94,23 @@ window.BENSON = {
   // watched-complete, protocol-unlocked and protocol-claimed here.
   progressWebhook: '',
 
-  // ---- The video on result.html (Wistia) --------------------------------
-  // vslFile is a video file in this folder, for testing before the real one
-  // is on Wistia; vslWistiaId takes over as soon as it is filled in. With
-  // both empty the page shows a placeholder.
-  // STAND-IN: vslFile is the booking confirmation video (4:37) until the VSL
-  // is filmed. Replace it before any traffic.
+  // ---- The video on result.html (Tella) ---------------------------------
+  // vslTellaId is the video on Tella: its ID, its link or its whole embed
+  // code. While it is empty, vslWistiaId plays, then vslFile. With all three
+  // empty the page shows a placeholder.
+  // vslFile is only a fallback here: the booking confirmation video.
+  // Benson's VSL (3:34, edited 2026-12-31) is on Tella.
+  vslTellaId: 'vid_cmyaz66a2005v08l220psdrxv',
+  // How fast the Tella video plays: 1 is normal, 1.1 is 10% faster.
+  vslSpeed: 1.1,
   vslWistiaId: '',
   vslFile: 'assets/confirm-video.mp4',
-  seconds: 600,              // runtime; corrected from the video once it loads
+  seconds: 214,              // runtime; corrected from the video once it loads
   // At this share of the video the gift is reached and the Training
   // Protocol & Recipe Bible buttons unlock. They open the booking pop-up.
-  unlockAtPercent: 75,
+  // 81.4% is 2:54 of the video, as Benson says "the button under this video
+  // has just unlocked". Re-time it if the video is re-cut.
+  unlockAtPercent: 81.4,
 
   // ---- Booking ---------------------------------------------------------
   // The live GHL calendar "Free 20-min Chat" (20 minutes, Australia/Perth),
